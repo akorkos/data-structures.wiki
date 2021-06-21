@@ -1,1 +1,1 @@
-Aristea Lachana - Alexandros Korkos
+Aristea Lachana - Alexandros Korkos, CSD @AUTh.
