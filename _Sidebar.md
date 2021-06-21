@@ -1,0 +1,1 @@
+[Πίνακας κατακερματισμού με ανοικτή διεύθυνση](https://github.com/akorkos/Domes-Dedomenwn-2021/wiki/Hash-Map)
